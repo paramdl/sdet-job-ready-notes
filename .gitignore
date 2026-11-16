@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+SDET-JobReady-Notes.md
+.DS_Store
+Thumbs.db
