@@ -1,0 +1,27 @@
+name: Mistake in the notes
+description: A typo, wrong answer, broken sample program or out-of-date command
+labels: [errata]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Where is it?
+      description: Part and section number, e.g. "Part 4, 4.6" or "PDF page 37"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+      description: Paste the text or code and say what happens when you follow it
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What should it say?
+  - type: input
+    id: versions
+    attributes:
+      label: Tool versions (for code problems)
+      description: e.g. Node 22, Playwright 1.49, Java 21

@@ -42,4 +42,4 @@ GitHub Actions rebuilds the PDF on every change to `parts/` and attaches it as a
 
 ## Licence
 
-Text and code are released under the [MIT Licence](LICENSE). Contributions and corrections are welcome: open an issue or a pull request.
+Text and code are released under the [MIT Licence](LICENSE). Corrections are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).

@@ -1,0 +1,15 @@
+name: Suggest a topic or improvement
+description: Something missing, unclear, or worth a new section
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like added or changed?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: e.g. "Asked in three interviews" or "Week 6 assumes this but never explains it"
